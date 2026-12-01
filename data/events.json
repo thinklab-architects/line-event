@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.kaa.org.tw/news_list.php?t1=1",
-  "scrapedAt": "2026-11-30T23:50:17.839Z",
+  "scrapedAt": "2026-12-01T13:18:50.742Z",
   "events": [
     {
       "title": "暫定~全國建築師高爾夫球錦標賽",
@@ -89,6 +89,25 @@
       "registerUrl": null,
       "extras": [],
       "category": "movie"
+    },
+    {
+      "title": "暫定鑑定講習",
+      "detailUrl": "https://www.kaa.org.tw/news_show.php?b=7397&t1=1",
+      "location": "本會大會議室",
+      "dates": [
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17"
+      ],
+      "timeInfo": [
+        "整日"
+      ],
+      "note": "細節",
+      "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7397",
+      "register": null,
+      "registerUrl": null,
+      "extras": [],
+      "category": "workshop"
     },
     {
       "title": "第17屆紀律委員會第35次會議",
@@ -440,7 +459,7 @@
       ],
       "note": "細節",
       "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7311",
-      "register": "已額滿",
+      "register": null,
       "registerUrl": null,
       "extras": [],
       "category": "workshop",
@@ -955,30 +974,6 @@
       "extras": [],
       "category": "other",
       "remarks": "請聯繫\nTYarchistudioBIM ｜ 庭御國際教育管理顧問有限公司\n07-5216117　｜　高雄市鹽埕區必信街 105 號 203 室\nLINE ID：tyarchistudiobim\n課程網站：tyarchistudiobim.com\n聯絡信箱：tyarchistudiobim@tyarchistudiobim.com"
-    },
-    {
-      "title": "第三梯次：「八仙山森林浴.綠美圖.勤美術館.中彰」二日遊",
-      "detailUrl": "https://www.kaa.org.tw/news_show.php?b=7220&t1=1",
-      "location": "八仙山森林＋綠美圖＋勤美術館＋中彰",
-      "dates": [
-        "2026-08-01",
-        "2026-08-02"
-      ],
-      "timeInfo": [
-        "全天"
-      ],
-      "note": "細節",
-      "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7220",
-      "register": null,
-      "registerUrl": null,
-      "extras": [],
-      "category": "outing",
-      "downloads": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=active/7220/c37d086ee78ec5a7a75df21e6c677210"
-        }
-      ]
     }
   ]
 }

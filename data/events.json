@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.kaa.org.tw/news_list.php?t1=1",
-  "scrapedAt": "2026-12-10T20:27:48.066Z",
+  "scrapedAt": "2026-12-11T10:44:05.447Z",
   "events": [
     {
       "title": "暫定~全國建築師高爾夫球錦標賽",
@@ -164,6 +164,23 @@
           "url": "https://www.kaa.org.tw/download.php?b=active/7373/4cd8b31c82133682cfe097b3482e2053"
         }
       ]
+    },
+    {
+      "title": "(暫定)第十八屆理事、監事候選人抽籤",
+      "detailUrl": "https://www.kaa.org.tw/news_show.php?b=7426&t1=1",
+      "location": "本會會議室",
+      "dates": [
+        "2027-01-12"
+      ],
+      "timeInfo": [
+        "下午2:30"
+      ],
+      "note": "細節",
+      "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7426",
+      "register": null,
+      "registerUrl": null,
+      "extras": [],
+      "category": "meeting"
     },
     {
       "title": "第17屆紀律委員會第34次會議",
@@ -471,7 +488,7 @@
       ],
       "note": "細節",
       "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7311",
-      "register": "已額滿",
+      "register": null,
       "registerUrl": null,
       "extras": [],
       "category": "workshop",
@@ -963,24 +980,6 @@
       ],
       "note": "細節",
       "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7281",
-      "register": null,
-      "registerUrl": null,
-      "extras": [],
-      "category": "other",
-      "remarks": "請聯繫\nTYarchistudioBIM ｜ 庭御國際教育管理顧問有限公司\n07-5216117　｜　高雄市鹽埕區必信街 105 號 203 室\nLINE ID：tyarchistudiobim\n課程網站：tyarchistudiobim.com\n聯絡信箱：tyarchistudiobim@tyarchistudiobim.com"
-    },
-    {
-      "title": "8/6 KAA × AI設計工作流實戰專班(因人數關係場地有調整)",
-      "detailUrl": "https://www.kaa.org.tw/news_show.php?b=7280&t1=1",
-      "location": "高雄市前鎮區中山二路 2 號13 樓之 7",
-      "dates": [
-        "2026-08-06"
-      ],
-      "timeInfo": [
-        "9:30–12:00"
-      ],
-      "note": "細節",
-      "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7280",
       "register": null,
       "registerUrl": null,
       "extras": [],

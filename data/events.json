@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.kaa.org.tw/news_list.php?t1=1",
-  "scrapedAt": "2026-12-11T10:44:05.447Z",
+  "scrapedAt": "2026-12-12T03:52:50.751Z",
   "events": [
     {
       "title": "暫定~全國建築師高爾夫球錦標賽",
@@ -488,7 +488,7 @@
       ],
       "note": "細節",
       "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7311",
-      "register": null,
+      "register": "已額滿",
       "registerUrl": null,
       "extras": [],
       "category": "workshop",

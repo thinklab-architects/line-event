@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.kaa.org.tw/news_list.php?t1=1",
-  "scrapedAt": "2026-12-24T02:06:16.143Z",
+  "scrapedAt": "2026-12-24T09:41:07.500Z",
   "events": [
     {
       "title": "暫定~全國建築師高爾夫球錦標賽",
@@ -127,7 +127,7 @@
       "category": "meeting"
     },
     {
-      "title": "(暫定)建築師公益諮詢活動(高雄市立圖書館 大社分館)",
+      "title": "建築師公益諮詢活動(高雄市立圖書館 大社分館)",
       "detailUrl": "https://www.kaa.org.tw/news_show.php?b=7372&t1=1",
       "location": "高雄市立圖書館 大社分館",
       "dates": [
@@ -522,7 +522,7 @@
       ],
       "note": "細節",
       "noteUrl": "https://www.kaa.org.tw/news_show.php?b=7311",
-      "register": null,
+      "register": "已額滿",
       "registerUrl": null,
       "extras": [],
       "category": "workshop",
